@@ -1,0 +1,234 @@
+.bd-placeholder-img {
+            font-size: 1.125rem;
+            text-anchor: middle;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        @media (min-width: 768px) {
+            .bd-placeholder-img-lg {
+                font-size: 3.5rem;
+            }
+        }
+
+    /*-- Custom styles for this template --*/
+/* Place this at the very end of Style.css (after all other rules) */
+
+.learnmore{
+    margin-bottom: 15px;
+}
+.title1{
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 30px;
+}
+
+.home-btn {
+  background: linear-gradient(135deg, #4caf4f00, #2e7d3200); /* green gradient */
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 50px; /* rounded pill */
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.home-btn:hover {
+  background: linear-gradient(135deg, #000000, #000000);
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  color: white;
+}
+
+a,
+a:link,
+a:visited,
+a:hover,
+a:active,
+a:focus {
+  text-decoration: none !important;    /* remove underline for all link states */
+  -webkit-text-decoration-skip: none;  /* better cross-browser handling */
+  text-decoration-skip-ink: none;
+}
+
+/* Extra specificity for Bootstrap classes used in your markup */
+.nav a,
+.link-secondary,
+.blog-header-logo,
+.stretched-link,
+.blog-post a {
+  text-decoration: none !important;
+}
+
+.navbar .nav-link {
+  padding: 3px 6px; /* add some space around links */
+  border-radius: 50px; /* rounded corners */
+  transition: all 0.2s ease-in-out;
+}
+
+.navbar .nav-link:hover {
+    font-weight: bold;
+    color: #00a6167e; /* darker text */
+    background-color: #f0f0f000; /* light grey hover box */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5); /* subtle shadow */
+}
+
+.banner-trends {
+    background-image: url("https://carnegie-production-assets.s3.amazonaws.com/static/media/images/Why_We_Need_a_Global_AI_Compact-9.png");
+    background-size: cover;          /* Make the image fully cover the div */
+    background-position: center;     /* Center the image */
+    background-repeat: no-repeat;    /* Don’t repeat the image */
+    position: relative;              /* For layering, if needed */
+    /* Optionally, add an overlay to darken the image for text readability */
+    }
+
+.banner-trends::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.4);  /* Semi-transparent black overlay for better text contrast */
+    z-index: 0;
+    }
+
+.banner-trends > .col-md-6 {
+    position: relative;
+    z-index: 1; /* Ensure text is above overlay */
+    }
+.banner-trends h1,
+.banner-trends p,
+.banner-trends a {
+    text-shadow: 10px 10px 15px rgba(0, 0, 0, 0.703);
+}
+
+    /*-- Custom styles for this template --
+        /* stylelint-disable selector-list-comma-newline-after */
+
+.blog-header {
+            line-height: 1;
+            border-bottom: 1px solid #e5e5e5;
+    }
+
+.navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+    }
+
+.blog-header-logo:hover {
+            text-decoration: none;
+    }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-weight: bold;
+        }
+
+        .display-4 {
+            font-size: 2.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .display-4 {
+                font-size: 3rem;
+            }
+            .blog-header-logo {
+                font-size: 2.25rem; /* larger on bigger screens */
+            }
+            
+        }
+
+        .nav-scroller {
+            position: relative;
+            z-index: 2;
+            height: 2.75rem;
+            overflow-y: hidden;
+        }
+
+        .nav-scroller .nav {
+            display: flex;
+            flex-wrap: nowrap;
+            padding-bottom: 1rem;
+            margin-top: -1px;
+            overflow-x: auto;
+            text-align: center;
+            white-space: nowrap;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .nav-scroller .nav-link {
+            padding-top: .75rem;
+            padding-bottom: .75rem;
+            font-size: .875rem;
+        }
+
+        .card-img-right {
+            height: 100%;
+            border-radius: 0 3px 3px 0;
+        }
+
+        .flex-auto {
+            flex: 0 0 auto;
+        }
+
+        .h-250 {
+            height: 250px;
+        }
+
+        @media (min-width: 768px) {
+            .h-md-250 {
+                height: 250px;
+            }
+        }
+
+        /* Pagination */
+        .blog-pagination {
+            margin-bottom: 4rem;
+        }
+
+        .blog-pagination>.btn {
+            border-radius: 2rem;
+        }
+
+        /*
+        * Blog posts
+        */
+        .blog-post {
+            margin-bottom: 4rem;
+        }
+
+        .blog-post-title {
+            margin-bottom: .25rem;
+            font-size: 2.5rem;
+        }
+
+        .blog-post-meta {
+            margin-bottom: 1.25rem;
+            color: #727272;
+        }
+
+        /*
+        * Footer
+        */
+        .blog-footer {
+            padding: 2.5rem 0;
+            color: #727272;
+            text-align: center;
+            background-color: #f9f9f9;
+            border-top: .05rem solid #e5e5e5;
+        }
+
+        .blog-footer p:last-child {
+            margin-bottom: 0;
+        }
+        
